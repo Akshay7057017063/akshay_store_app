@@ -1,0 +1,50 @@
+/* Custom properties to match Shopify's palette */
+:root {
+  --p-color-bg-surface: #ffffff;
+  --p-color-border-subdued: #ebebeb;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f6f6f7; /* Shopify's standard background gray */
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* 🌀 Spinner Animation for your <Loader /> component */
+.custom-loader {
+  width: 40px;
+  height: 40px;
+  border: 3px solid #e1e3e5;
+  border-radius: 50%;
+  border-top-color: #008060; /* Shopify Green */
+  animation: spin 1s ease-in-out infinite;
+  margin-bottom: 12px;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ✨ Order Card Hover Effect */
+.order-card-container {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  cursor: pointer;
+}
+
+.order-card-container:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border-color: #008060 !important;
+}
+
+/* Helper for the Empty State alignment */
+.empty-state-wrapper {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+/* Ensure the App Bridge iframe looks seamless */
+#root {
+  min-height: 100vh;
+}
